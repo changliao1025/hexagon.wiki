@@ -1,1 +1,1 @@
-Welcome to the hexagon wiki!
+Why did I started the project? 
