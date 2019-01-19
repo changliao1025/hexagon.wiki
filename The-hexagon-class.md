@@ -1,0 +1,26 @@
+The hexagon class should have the following member variables:
+* iFlag_active
+* iFlag_watershed
+* iFlag_stream
+* iFlag_ocean
+* iFlag_lake
+* iFlag_land
+* iFlag_first_reach
+* iFlag_last_reach
+* iFlag_headwater
+* iFlag_confluence
+* iSegment
+* iSubbasin
+* nNeighbor
+* nUpslope
+* nDownslope
+* nVertex
+* lIndex
+* lIndex_downslope
+* lAccumulation
+* dSlope
+* dLength_edge
+* dLatitude
+* dLongitude
+* dArea
+* dTwi
